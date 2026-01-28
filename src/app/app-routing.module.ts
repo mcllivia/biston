@@ -11,6 +11,10 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+  {
+    path: 'love',
+    loadChildren: () => import('./love/love.module').then( m => m.LoveModule)
+  },
 ];
 
 @NgModule({
